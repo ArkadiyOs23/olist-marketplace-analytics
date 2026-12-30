@@ -4,6 +4,10 @@ Analysis of 96,000 delivered orders from a Brazilian marketplace (January 2017 t
 
 Stack: SQL (DuckDB), Python, pandas, statsmodels, matplotlib.
 
+[Open the interactive dashboard](https://htmlpreview.github.io/?https://github.com/ArkadiyOs23/olist-marketplace-analytics/blob/main/docs/index.html): sales, late orders and reviews with filters by period and state.
+
+[![Dashboard with sales, late orders and reviews](images/08_dashboard.png)](https://htmlpreview.github.io/?https://github.com/ArkadiyOs23/olist-marketplace-analytics/blob/main/docs/index.html)
+
 ## What I found
 
 Buyers rarely come back. 3% of them placed a second order, or 4.6% among those with a full year of history. Acquisition has to pay off on the first order, which is about R$21 at a 15% commission. The dataset has no commission, so 15% is my assumption.
@@ -42,7 +46,8 @@ Delays are concentrated. November 2017, February 2018 and March 2018 had 48% of 
 ```
 notebooks/olist_analysis.ipynb   full analysis with charts
 sql/                             queries, run 00_base.sql first
-dashboard/                       aggregated CSV files for a BI tool
+docs/index.html                  interactive dashboard, one HTML file
+dashboard/                       aggregated CSV files behind the dashboard
 images/                          charts
 ```
 
